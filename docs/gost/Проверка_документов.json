@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Техническое_задание_Призрак_оперы.pdf",
+    "pages": 24,
+    "numbered_document_sheets": 23,
+    "approval_sheets": 1,
+    "student": "Фирсова Елизавета Юрьевна",
+    "size": 176564,
+    "sha256": "ffae037797bc5c1fd2c94dba0c511725a0f65d3e0c3909604f88c531c75c7271",
+    "body_geometry": "passed",
+    "approval_sheet_in_document_count": false
+  },
+  {
+    "name": "Описание_программы_Призрак_оперы.pdf",
+    "pages": 23,
+    "numbered_document_sheets": 22,
+    "approval_sheets": 1,
+    "student": "Фирсова Елизавета Юрьевна",
+    "size": 164291,
+    "sha256": "3e0dbe6fea1c5c612fdbd818dd9e1d8c212efecfeadc822f531f1d3c79386622",
+    "body_geometry": "passed",
+    "approval_sheet_in_document_count": false
+  },
+  {
+    "name": "Руководство_пользователя_Призрак_оперы.pdf",
+    "pages": 25,
+    "numbered_document_sheets": 24,
+    "approval_sheets": 1,
+    "student": "Фирсова Елизавета Юрьевна",
+    "size": 177948,
+    "sha256": "ca893debb32e21add3b9bdb62f72200b57775cbe8bf1f1c23b14c24d79139da6",
+    "body_geometry": "passed",
+    "approval_sheet_in_document_count": false
+  }
+]

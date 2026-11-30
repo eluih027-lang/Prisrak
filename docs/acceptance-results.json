@@ -1,0 +1,992 @@
+{
+  "tests": [
+    {
+      "name": "4 chapters, 6 unique pages, five story choices",
+      "ok": true
+    },
+    {
+      "name": "all 32 story paths respect counters and reach all four ending conditions",
+      "ok": true
+    },
+    {
+      "name": "finale blocks duet and premiere with insufficient resources",
+      "ok": true
+    },
+    {
+      "name": "each of four available final choices opens its own ending",
+      "ok": true
+    },
+    {
+      "name": "landing restores jumps and prevents falling through floor",
+      "ok": true
+    },
+    {
+      "name": "archive requires exactly six pages and both trust thresholds",
+      "ok": true
+    },
+    {
+      "name": "both musical locks accept correct input and allow retry",
+      "ok": true
+    },
+    {
+      "name": "echo reveals platforms temporarily and cannot bypass cooldown",
+      "ok": true
+    },
+    {
+      "name": "double jump stops at two; dash continues without movement held",
+      "ok": true
+    },
+    {
+      "name": "page collection saves once and survives death",
+      "ok": true
+    },
+    {
+      "name": "settings do not change saved chapter or coordinates",
+      "ok": true
+    },
+    {
+      "name": "standalone settings take priority after reload",
+      "ok": true
+    },
+    {
+      "name": "valid v1 through v4 saves remain readable",
+      "ok": true
+    },
+    {
+      "name": "malformed saves leave state intact and offer a new game",
+      "ok": true
+    },
+    {
+      "name": "unfinished decision is restored after continuing",
+      "ok": true
+    },
+    {
+      "name": "completed ending is restored without reopening combat",
+      "ok": true
+    },
+    {
+      "name": "boss wave collision uses world coordinates with a scrolled camera",
+      "ok": true
+    },
+    {
+      "name": "jump clears boss wave; boss body still collides",
+      "ok": true
+    },
+    {
+      "name": "boss needs three timed echo hits and persists defeat",
+      "ok": true
+    },
+    {
+      "name": "respawn clears dash and wall momentum",
+      "ok": true
+    },
+    {
+      "name": "new game cannot save coordinates from the previous chapter",
+      "ok": true
+    },
+    {
+      "name": "chapter restart resets mechanisms, keeps pages and decisions",
+      "ok": true
+    },
+    {
+      "name": "menu Space uses native buttons; auto-repeat cannot skip choices",
+      "ok": true
+    },
+    {
+      "name": "decision history saves labels and survives a reload",
+      "ok": true
+    },
+    {
+      "name": "legacy history does not invent the first decision",
+      "ok": true
+    },
+    {
+      "name": "malformed and duplicate decision history is rejected",
+      "ok": true
+    },
+    {
+      "name": "archive is accessible before collecting pages and preserves return screen",
+      "ok": true
+    },
+    {
+      "name": "ending requirements agree with actual final options for every story path",
+      "ok": true
+    },
+    {
+      "name": "tutorial follows position, can be hidden and does not stop movement",
+      "ok": true
+    },
+    {
+      "name": "worker changes live roofs and secures stage props after loading",
+      "ok": true
+    },
+    {
+      "name": "both roof choices create different usable descent platforms",
+      "ok": true
+    },
+    {
+      "name": "Raoul bridge and Erik melody depend on earlier choices",
+      "ok": true
+    },
+    {
+      "name": "exits cannot skip the five story decisions",
+      "ok": true
+    },
+    {
+      "name": "hint playback works silently, flashes all four notes and freezes input",
+      "ok": true
+    },
+    {
+      "name": "incorrect notes remain visible while a new attempt starts empty",
+      "ok": true
+    },
+    {
+      "name": "closing a puzzle stops playback and R is handled only inside puzzles",
+      "ok": true
+    },
+    {
+      "name": "all four endings are attainable by real sequences of five decisions",
+      "ok": true
+    },
+    {
+      "name": "first mechanism activates a persistent moving lift without blocking the normal route",
+      "ok": true
+    },
+    {
+      "name": "overlay traps Tab and Shift+Tab within available buttons",
+      "ok": true
+    },
+    {
+      "name": "archive tabs support arrows, Home and End",
+      "ok": true
+    },
+    {
+      "name": "focus moves to actual choice buttons after skipping dialogue",
+      "ok": true
+    },
+    {
+      "name": "render and game loop run on every chapter, dialogue and puzzle",
+      "ok": true
+    },
+    {
+      "name": "moving checkpoint respawns on its current top in every phase",
+      "ok": true
+    },
+    {
+      "name": "all checkpoint markers restore a supported position in both routes",
+      "ok": true
+    },
+    {
+      "name": "moving platform phase and echo cooldown survive continue",
+      "ok": true
+    },
+    {
+      "name": "mid-air load preserves used jumps and vertical velocity",
+      "ok": true
+    },
+    {
+      "name": "dash direction and remaining duration survive a reload",
+      "ok": true
+    },
+    {
+      "name": "new game preserves found endings even if reloaded during prologue",
+      "ok": true
+    },
+    {
+      "name": "invalid motion snapshots never modify the live story",
+      "ok": true
+    },
+    {
+      "name": "chapter changes reset hint, particle and puzzle transient state",
+      "ok": true
+    },
+    {
+      "name": "echo wins a valid last-frame hit before attack phase changes",
+      "ok": true
+    },
+    {
+      "name": "same-frame echo reveals a platform before landing collision",
+      "ok": true
+    },
+    {
+      "name": "journal and pagehide flush progress but the loaded menu cannot overwrite it",
+      "ok": true
+    },
+    {
+      "name": "new game confirmation preserves progress on cancel and settings return",
+      "ok": true
+    },
+    {
+      "name": "modifier shortcuts and menu Space releases cannot change a jump",
+      "ok": true
+    },
+    {
+      "name": "only the active archive tab participates in Tab navigation",
+      "ok": true
+    },
+    {
+      "name": "a valid legacy position inside a shifted platform recovers safely",
+      "ok": true
+    },
+    {
+      "name": "storage failure still permits in-memory Continue in the same tab",
+      "ok": true
+    },
+    {
+      "name": "pause checkpoint return preserves solved mechanisms and collected pages",
+      "ok": true
+    },
+    {
+      "name": "controls opened from pause return to pause, including cancelled new game",
+      "ok": true
+    },
+    {
+      "name": "Enter on a note pad keeps focus on the same note after rendering",
+      "ok": true
+    },
+    {
+      "name": "final interaction requires the stage height as well as horizontal proximity",
+      "ok": true
+    },
+    {
+      "name": "all 32 decision paths survive a reload after every choice",
+      "ok": true
+    },
+    {
+      "name": "jump trajectory and landing stay bounded at 30, 60 and 120 FPS",
+      "ok": true
+    },
+    {
+      "name": "moving ledges do not carry a standing actor into fixed ceilings across a cycle",
+      "ok": true
+    },
+    {
+      "name": "training lift can be crossed from below and landed on from above",
+      "ok": true
+    },
+    {
+      "name": "physics route backstage / raoul",
+      "ok": true
+    },
+    {
+      "name": "physics route rooftops / raoul",
+      "ok": true
+    },
+    {
+      "name": "physics route catacombs / raoul",
+      "ok": true
+    },
+    {
+      "name": "physics route stage / raoul",
+      "ok": true
+    },
+    {
+      "name": "physics route backstage / phantom",
+      "ok": true
+    },
+    {
+      "name": "physics route rooftops / phantom",
+      "ok": true
+    },
+    {
+      "name": "physics route catacombs / phantom",
+      "ok": true
+    },
+    {
+      "name": "physics route stage / phantom",
+      "ok": true
+    }
+  ],
+  "routes": [
+    {
+      "chapter": "backstage",
+      "route": "raoul",
+      "worker": true,
+      "platforms": 15,
+      "totalPlatforms": 17,
+      "pages": [
+        "p1"
+      ],
+      "objects": [
+        "backstageLift"
+      ],
+      "checkpoints": [
+        0,
+        1
+      ],
+      "goal": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          13
+        ]
+      ]
+    },
+    {
+      "chapter": "rooftops",
+      "route": "raoul",
+      "worker": true,
+      "platforms": 16,
+      "totalPlatforms": 17,
+      "pages": [
+        "p2",
+        "p3"
+      ],
+      "objects": [],
+      "checkpoints": [
+        0,
+        1
+      ],
+      "goal": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          10,
+          9
+        ]
+      ]
+    },
+    {
+      "chapter": "catacombs",
+      "route": "raoul",
+      "worker": true,
+      "platforms": 20,
+      "totalPlatforms": 22,
+      "pages": [
+        "p4",
+        "p5"
+      ],
+      "objects": [
+        "chasmRune",
+        "catacombRune",
+        "catacombMusic"
+      ],
+      "checkpoints": [
+        0,
+        1
+      ],
+      "goal": true,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          19,
+          17
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          15,
+          14
+        ]
+      ]
+    },
+    {
+      "chapter": "stage",
+      "route": "raoul",
+      "worker": true,
+      "platforms": 19,
+      "totalPlatforms": 20,
+      "pages": [
+        "p6"
+      ],
+      "objects": [
+        "rope2",
+        "rope1",
+        "rope3",
+        "stageMusic"
+      ],
+      "checkpoints": [
+        0,
+        1
+      ],
+      "goal": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          13
+        ]
+      ]
+    },
+    {
+      "chapter": "backstage",
+      "route": "phantom",
+      "worker": false,
+      "platforms": 15,
+      "totalPlatforms": 17,
+      "pages": [
+        "p1"
+      ],
+      "objects": [
+        "backstageLift"
+      ],
+      "checkpoints": [
+        0,
+        1
+      ],
+      "goal": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          13
+        ]
+      ]
+    },
+    {
+      "chapter": "rooftops",
+      "route": "phantom",
+      "worker": false,
+      "platforms": 15,
+      "totalPlatforms": 16,
+      "pages": [
+        "p2",
+        "p3"
+      ],
+      "objects": [],
+      "checkpoints": [
+        0,
+        1
+      ],
+      "goal": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          12
+        ]
+      ]
+    },
+    {
+      "chapter": "catacombs",
+      "route": "phantom",
+      "worker": false,
+      "platforms": 19,
+      "totalPlatforms": 21,
+      "pages": [
+        "p4",
+        "p5"
+      ],
+      "objects": [
+        "chasmRune",
+        "catacombRune",
+        "catacombMusic"
+      ],
+      "checkpoints": [
+        0,
+        1
+      ],
+      "goal": true,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          19,
+          17
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          15,
+          14
+        ]
+      ]
+    },
+    {
+      "chapter": "stage",
+      "route": "phantom",
+      "worker": false,
+      "platforms": 18,
+      "totalPlatforms": 19,
+      "pages": [
+        "p6"
+      ],
+      "objects": [
+        "rope2",
+        "rope1",
+        "rope3",
+        "stageMusic"
+      ],
+      "checkpoints": [
+        0,
+        1
+      ],
+      "goal": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          11,
+          12
+        ]
+      ]
+    }
+  ],
+  "source_sha256": "085815e795c318d1a03d77b523f6f8ae5a5b274682db0d6fd5ca023b142320e3",
+  "version": "1.2.0",
+  "runtime_engine": "JavaScriptCore",
+  "full_browser": false
+}
