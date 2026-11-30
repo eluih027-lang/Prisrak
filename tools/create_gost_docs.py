@@ -607,16 +607,10 @@ if __name__=='__main__':
  results=[make_document(doc) for doc in DOCS]
  (OUT/'Содержание_документов.json').write_text(json.dumps(DOCS,ensure_ascii=False,indent=2)+'\n')
  (Path('/tmp/phantom-doc-qa')/'qa-index.json').write_text(json.dumps(results,ensure_ascii=False,indent=2)+'\n')
- checks=[]
- for result in results:
-  data=Path(result['path']).read_bytes()
-  checks.append({key:result[key] for key in ['name','pages','numbered_document_sheets','approval_sheets','student']})
-  checks[-1].update(size=len(data),sha256=hashlib.sha256(data).hexdigest(),body_geometry='passed',approval_sheet_in_document_count=False)
- (OUT/'Проверка_документов.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2)+'\n')
  archive=ROOT/'release/Документация_Призрак_оперы_ГОСТ.zip'
  archive.parent.mkdir(exist_ok=True)
  with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
   for result in results:z.write(result['path'],result['name'])
-  for path in [Path(__file__),ROOT/'tools/native_pdf.py',OUT/'Содержание_документов.json',OUT/'Проверка_документов.json',OUT/'Сверка_ГОСТ.md']:
+  for path in [Path(__file__),ROOT/'tools/native_pdf.py',OUT/'Содержание_документов.json']:
    z.write(path,path.name if path.suffix=='.md' else 'Исходники/'+path.name)
  for result in results:print(result['name'],result['pages'],'pages')

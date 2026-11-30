@@ -1,2 +1,2 @@
 e85a2b10550772b6704a6f1e0a14393ff545a3524b539dc0960f9dbbdbae6429  phantom-last-score-1.1.0.zip
-7de3c328e61a1fea1abbed547ce71f7f6670f67cef493d0560f63a5f9fbf4fc8  phantom-last-score-1.2.0.zip
+d9b062e7f6dcfa7efa031af5c1ae808580fb2d9b97825abf4891bc8b12ccaceb  phantom-last-score-1.2.0.zip
